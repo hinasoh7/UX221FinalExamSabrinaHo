@@ -3,3 +3,4 @@ node_modules
 dist
 package-lock.json
 .wordpress
+wp-content/plugins/user-registration/vendor/stripe/stripe-php/README.md
